@@ -1,0 +1,274 @@
+/* 
+  Estilos generales para todo el portafolio.
+  Fondo oscuro y texto claro para facilitar la lectura.
+*/
+body {
+  background: linear-gradient(270deg, #ebebf1, #57575e, #0c0c0c);
+  color: #ddd;              /* Color de texto claro */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Tipografía legible */
+  line-height: 2;      /* Espacio entre líneas para mejor lectura */
+  margin: 0;
+  padding: 0;
+
+  /* Barra de navegación */
+.navbar { 
+  background: linear-gradient(270deg, #ebebf1, #57575e, #0c0c0c);
+  height: 60px; /* Altura de la barra */
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Centrar los enlaces */
+  border-bottom: 2px solid #57575e; /* Línea abajo */
+  position: relative;
+  padding-left: 0;
+}
+
+/* Estilo de los enlaces de navegación */
+.navbar a {
+  color: #ddd; /* Color claro */
+  text-decoration: none; /* Quitar subrayado */
+  padding: 15px 25px; /* Espaciado interno */
+  display: inline-block;
+  transition: background-color 0.3s; /* Transición suave en hover */
+}
+
+/* Cambio de fondo cuando pasamos el cursor por encima */
+.navbar a:hover {
+  background-color: #57575e; 
+}
+.navbar-icon {
+  height: 47px;      /* Alto del icono */
+  position: absolute;
+  left: 0;
+  margin-left: 0;
+  margin-right: 16px;
+  vertical-align: middle;
+
+}
+}
+
+/* Estilo del encabezado principal */
+header {
+  background-image: url('imagenes/fondoheader.jpg');
+  background-size: cover; /* La imagen cubre todo el header */
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 10px;
+  text-align: center;
+  font-size: 100%;
+  font-weight: bold;
+  letter-spacing: 2px; /* Espacio entre letras para mejor efecto */
+  border-bottom: 2px solid #57575e; /* Línea separadora */
+}
+
+header h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  color: #131212; /* Color crema claro */
+  margin-bottom: 5px;
+  font-size: 2.5em;
+}
+
+header h3 {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 400;
+  color: #131212; /* Gris claro */
+  margin-top: 0;
+  font-size: 1.2em;
+}
+
+
+/* Contenido principal */
+main {
+  max-width: 900px;  /* Ancho máximo para lectura cómoda */
+  margin: 30px auto; /* Centrar vertical y horizontalmente */
+  padding: 0 20px 60px 20px; /* Espaciado interno */
+}
+
+/* Secciones por defecto ocultas para usar con JS si fuera necesario */
+/* En los archivos separados mostramos siempre la sección visible, así que aquí no se usa */
+
+
+/* Títulos principales */
+h2 {
+  border-bottom: 2px solid #57575e;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+/* Lista de habilidades */
+ul.habilidades {
+  list-style: none; /* Quitamos viñetas */
+  padding-left: 0;  /* Quitamos padding izquierdo */
+  align-items: center;
+  list-style: none;        /* Quitar viñetas */
+  padding-left: 0;         /* Quitar espacio izquierdo */
+  
+  
+  
+  /* Poner en fila horizontal */
+  justify-content: center;
+  display: flex;
+  gap: 30px;               /* Espacio entre cada habilidad */
+  flex-wrap: wrap;         /* Que las habilidades se muevan a otra línea si no caben */
+  align-items: center;   
+  
+}
+
+ul.habilidades img {
+  width: 50px; /* Ancho de los iconos */
+  height: 40px; /* Alto de los iconos */
+  vertical-align: middle; /* Alineación vertical */
+  padding: 10px;
+  margin-right: 1px; /* Espacio entre icono y texto */
+  filter: drop-shadow(2px 4px 6px rgb(238, 238, 234)); /* Sombra para destacar */
+}
+
+/* Cada habilidad en un cuadro */
+ul.habilidades li {
+  background-color: #2f2f30;
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  border-radius: 5px; /* Bordes redondeados */
+  width: fit-content; /* Tamaño ajustado al contenido */
+  box-shadow: 0px 0px 20px rgb(238, 238, 234); /* Sombra sutil para destacar */
+}
+
+ul.estudios {
+  list-style: none; /* Quitamos viñetas */
+  padding-left: 0;  /* Quitamos padding izquierdo */
+  align-items: center;
+  list-style: none;        /* Quitar viñetas */
+  padding-left: 0;         /* Quitar espacio izquierdo */
+  
+  
+  
+  /* Poner en fila horizontal */
+  justify-content: center;
+  display: flex;
+  gap: 30px;               /* Espacio entre cada habilidad */
+  flex-wrap: wrap;         /* Que las habilidades se muevan a otra línea si no caben */
+  align-items: center;
+  
+}
+
+ul.estudios img {
+  width: 50px; /* Ancho de los iconos */
+  height: 40px; /* Alto de los iconos */
+  vertical-align: middle; /* Alineación vertical */
+  padding: 10px;
+  margin-right: 1px; /* Espacio entre icono y texto */
+  filter: drop-shadow(2px 4px 6px rgb(238, 238, 234)); /* Sombra para destacar */
+}
+
+ul.estudios li {
+  background-color: #2f2f30;
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  border-radius: 5px; /* Bordes redondeados */
+  width: fit-content; /* Tamaño ajustado al contenido */
+  box-shadow: 0px 0px 20px rgb(238, 238, 234); /* Sombra sutil para destacar */
+}
+
+/* Estilo para proyectos */
+.project {
+  background-color: #2f2f30;
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 900px;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  box-shadow: 0px 0px 20px rgb(238, 238, 234);
+}
+
+
+
+
+.project h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  color: #805a5a;
+  margin-bottom: 10px;
+  font-size: 1.2em;
+  text-align: left;
+}
+
+.project h3:hover {
+  color: #8f3338;
+ 
+}
+
+.project-description p {
+  font-family: 'Playfair Display', serif;
+  color: #ddd;
+  margin: 10px 0;
+  font-size: 0.9em; /* Reducido */
+  text-align: justify;
+}
+
+.project-image {
+  width: 250px;
+  height: 200px;
+  padding: 10px;
+  filter: drop-shadow(2px 4px 6px rgb(238, 238, 234));
+}
+
+.github-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ddd;
+  font-family: 'Playfair Display', serif;
+  text-decoration: none;
+  font-size: 0.9em;
+  margin-top: 10px;
+}
+
+.github-button:hover {
+  color: #8f3338;
+}
+
+.github-button img {
+  width: 40px;
+  height: 40px;
+
+
+}
+/* Estilo para la sección de contacto, links con borde y efecto hover */
+.contact-links a {
+  display: inline-block;
+  margin-right: 20px;
+  color: #ddd;
+  text-decoration: none;
+  font-weight: bold;
+  align-items: center;
+  
+  padding: 10px 15px;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.contact-links a img  {
+  width: 80px; /* Ancho de los iconos */
+  height: 70px; /* Alto de los iconos */
+  vertical-align: middle; /* Alineación vertical */
+  margin-right: 8px; /* Espacio entre icono y texto */
+  align-items: center;
+}
+
+/* Cambio de fondo y borde al pasar mouse */
+.contact-links a:hover {
+  background-color: #57575e;
+}
+
+/* Pie de página */
+footer {
+  background: linear-gradient(170deg, #ebebf1, #57575e, #0c0c0c);
+  text-align: center;
+  color: #fcfcff;
+  padding: 20px;
+  font-size: 0.9em;
+  border-top: 1px solid #57575e;
+}
